@@ -2,6 +2,7 @@
   "connection": {
     "ip": "192.168.1.41",
     "port": 1502,
+    "unitId": 1
   },
 "sensors":[
   { "name": "TEMP", "address": 0, "type": "FLOAT32" },
