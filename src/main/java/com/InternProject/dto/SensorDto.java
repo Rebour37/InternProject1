@@ -1,7 +1,7 @@
 package com.InternProject.dto;
 
-public class DeviceDto {
+public class SensorDto {
     private String name;
-    private int address;
+    private int adress;
     private String type;
 }
