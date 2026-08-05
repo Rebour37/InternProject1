@@ -3,6 +3,14 @@ package com.InternProject.dto;
 public class ConnectionDto {
     private String ip;
     private int port;
+    private int unitId;
+    public int getUnitId() {
+        return unitId;
+    }
+
+    public void setUnitId(int unitId) {
+        this.unitId = unitId;
+    }
 
     public String getIp() {
         return ip;
