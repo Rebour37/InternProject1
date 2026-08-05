@@ -4,8 +4,8 @@
     "port": 1502,
   },
 "sensors":[
-  { "name": "SENSOR 1", "address": 0, "type": "FLOAT32" },
-  { "name": "SENSOR 2", "address": 2, "type": "FLOAT32" },
+  { "name": "TEMP", "address": 0, "type": "FLOAT32" },
+  { "name": "RPM", "address": 2, "type": "FLOAT32" },
   { "name": "SENSOR 3", "address": 4, "type": "FLOAT32" },
   { "name": "SENSOR 4", "address": 6, "type": "FLOAT32" },
   { "name": "SENSOR 5", "address": 8, "type": "FLOAT32" },
