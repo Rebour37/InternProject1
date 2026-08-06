@@ -26,7 +26,7 @@ public class ConfigService {
         }catch (Exception e){
             System.out.println("JSON DOSYASI OKUNAMADI");
         }
-    }git status
+    }
 
 
     public ConnectionDto getConnection() {
