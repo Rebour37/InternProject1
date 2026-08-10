@@ -1,6 +1,7 @@
 package com.InternProject.config;
 import com.InternProject.dto.ConnectionDto;
 import com.InternProject.dto.ModbusConfigDto;
+import com.InternProject.dto.ModbusDataDto;
 import com.InternProject.dto.SensorDto;
 import jakarta.annotation.PostConstruct;
 import org.springframework.stereotype.Service;
@@ -27,6 +28,7 @@ public class ConfigService {
             System.out.println("JSON DOSYASI OKUNAMADI");
         }
     }
+
 
 
     public ConnectionDto getConnection() {
