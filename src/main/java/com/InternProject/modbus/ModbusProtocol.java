@@ -15,7 +15,6 @@ public class ModbusProtocol {
   private ModbusReadRegister modbusReadRegister;
 private ModbusClient modbusClient;
 
-
     private int unitId;
     private int quantity;
 
@@ -33,6 +32,10 @@ private float value;
         unitId = configService.getConnection().getUnitId();
         registers = configService.getSensors();
     }
+
+
+
+
     public void readSensor() {
         modbusDataList.clear();
         modbusClient.connect();

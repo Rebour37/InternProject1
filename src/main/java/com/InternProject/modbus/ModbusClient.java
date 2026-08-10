@@ -22,19 +22,16 @@ public ModbusClient(ConfigService service){
     ip = configService.getConnection().getIp();
     port = configService.getConnection().getPort();
 }
-public void connect(){
+public void connect() {
     try {
-        socket = new Socket(ip,port);
-        System.out.println("Socket Bağlantısı Oluşturuldu");
-
+        if (( socket == null || socket.isConnected()) == false  || socket.isClosed()) {
+            socket = new Socket(ip, port);
+            System.out.println("Socket Bağlantısı Oluşturuldu");
+        }
     } catch (IOException e) {
         System.out.println("Socket Bağlantısı Oluşturulamadı");
     }
-
-
 }
     public Socket getSocket() {
         return socket;}
-
-
 }
