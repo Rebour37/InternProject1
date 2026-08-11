@@ -33,7 +33,7 @@ private float value;
         registers = configService.getSensors();
     }
 
-    public void readSensor() {
+    public List<ModbusDataDto> readSensor() {
         modbusDataList.clear();
         modbusClient.connect();
         for (SensorDto sensor : registers) {
@@ -53,7 +53,8 @@ data.setAddress(sensor.getAddress());
 data.setType(sensor.getType());
 data.setValue(value);
 modbusDataList.add(data);
+
         }
-    }
+       return modbusDataList;}
 
 }
