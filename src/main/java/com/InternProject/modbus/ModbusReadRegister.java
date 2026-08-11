@@ -15,11 +15,9 @@ public class ModbusReadRegister {
                             (response[12] & 0xFF);
 
             float value = Float.intBitsToFloat(bits);
-
             return value;
 
         } else {
-
             short value =
                     (short) (((response[9] & 0xFF) << 8) |
                             (response[10] & 0xFF));

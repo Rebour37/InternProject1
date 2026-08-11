@@ -11,8 +11,8 @@ public class ModbusCreateRequest {
     int transactionId = 1;
     int protocolId = 0;
     private Socket socket;
-public ModbusCreateRequest(ModbusClient connect){
-    modbusClient = connect;
+public ModbusCreateRequest(ModbusClient modbusClient){
+    this.modbusClient = modbusClient;
 }
     public byte[] createRequest(int address, int quantity, int unitId) {
         byte[] request = new byte[12];
@@ -37,15 +37,15 @@ public ModbusCreateRequest(ModbusClient connect){
 
         return request;
     }
-    public byte[] sendRequest(byte[] request,int quanity) {
+    public byte[] sendRequest(byte[] request,int quantity) {
         try {
             socket = modbusClient.getSocket();
             socket.getOutputStream().write(request);
             socket.getOutputStream().flush();
-            if(quanity == 2) {
-                return socket.getInputStream().readNBytes(13);
-            }
-            else{return socket.getInputStream().readNBytes(11);}
+            int responseLength = 9 + (quantity * 2);
+            return socket.getInputStream().readNBytes(responseLength);
+
+
         } catch (IOException e) {
             System.out.println("Request Gönderilemedi");
             return null;

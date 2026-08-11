@@ -1,8 +1,6 @@
 package com.InternProject.modbus;
 
 import com.InternProject.config.ConfigService;
-import com.InternProject.dto.ConnectionDto;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.io.IOException;
@@ -13,25 +11,33 @@ public class ModbusClient {
     private ConfigService configService;
 private String ip;
 private int port;
-
-
 private Socket socket;
 
-public ModbusClient(ConfigService service){
-    configService = service;
+public ModbusClient(ConfigService configService){
+    this.configService = configService;
+
     ip = configService.getConnection().getIp();
     port = configService.getConnection().getPort();
 }
-public void connect() {
-    try {
-        if (( socket == null || socket.isConnected()) == false  || socket.isClosed()) {
-            socket = new Socket(ip, port);
-            System.out.println("Socket Bağlantısı Oluşturuldu");
+    public void connect() {
+        while (true) {
+            try {
+                if (socket == null || socket.isClosed() || !socket.isConnected()) {
+                    socket = new Socket(ip, port);
+                    System.out.println("Socket Bağlantısı Oluşturuldu");
+                }
+                break;
+            } catch (IOException e) {
+                System.out.println("Socket Bağlantısı Oluşturulamadı");
+                try {
+                    Thread.sleep(2000);
+                } catch (InterruptedException ex) {
+                    Thread.currentThread().interrupt();
+                    break;
+                }
+            }
         }
-    } catch (IOException e) {
-        System.out.println("Socket Bağlantısı Oluşturulamadı");
     }
-}
     public Socket getSocket() {
         return socket;}
 }
