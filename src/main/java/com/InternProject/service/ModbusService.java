@@ -1,15 +1,19 @@
-package com.InternProject.modbus;
+package com.InternProject.service;
 
 import com.InternProject.config.ConfigService;
 import com.InternProject.dto.ModbusDataDto;
 import com.InternProject.dto.SensorDto;
+import com.InternProject.modbus.ModbusClient;
+import com.InternProject.modbus.ModbusCreateRequest;
+import com.InternProject.modbus.ModbusGetType;
+import com.InternProject.modbus.ModbusReadRegister;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
 import java.util.List;
 
 @Service
-public class ModbusProtocol {
+public class ModbusService {
     private ConfigService configService;
     private ModbusCreateRequest modbusCreateRequest;
     private ModbusReadRegister modbusReadRegister;
@@ -23,7 +27,7 @@ public class ModbusProtocol {
     private List<SensorDto> registers;
 
 
-    public ModbusProtocol(ConfigService configService, ModbusCreateRequest modbusCreateRequest, ModbusReadRegister modbusReadRegister, ModbusClient modbusClient,ModbusGetType modbusGetType) {
+    public ModbusService(ConfigService configService, ModbusCreateRequest modbusCreateRequest, ModbusReadRegister modbusReadRegister, ModbusClient modbusClient,ModbusGetType modbusGetType) {
         this.modbusGetType = modbusGetType;
         this.modbusClient = modbusClient;
         this.modbusReadRegister = modbusReadRegister;
@@ -61,6 +65,5 @@ public class ModbusProtocol {
             modbusDataList.add(data);
         }
    return modbusDataList; }
->>>>>>> feature/modbus-berat
 
 }

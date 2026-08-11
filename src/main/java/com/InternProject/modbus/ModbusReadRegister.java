@@ -1,8 +1,9 @@
 package com.InternProject.modbus;
 
-import org.springframework.stereotype.Service;
+import org.springframework.stereotype.Component;
 
-@Service
+
+@Component
 public class ModbusReadRegister {
     public float readResponse(byte[] response, int quanity) {
 

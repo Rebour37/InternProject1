@@ -1,10 +1,10 @@
 package com.InternProject.modbus;
-import org.springframework.stereotype.Service;
+import org.springframework.stereotype.Component;
 
 import java.io.IOException;
 import java.net.Socket;
 
-@Service
+@Component
 public class ModbusCreateRequest {
 
     private ModbusClient modbusClient;

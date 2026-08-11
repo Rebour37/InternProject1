@@ -1,22 +1,22 @@
 package com.InternProject.scheduler;
 
 import com.InternProject.config.ConfigService;
-import com.InternProject.modbus.ModbusProtocol;
+import com.InternProject.service.ModbusService;
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Component;
 
 @Component
 public class ModbusScheduler {
     private final ConfigService configService;
-    private ModbusProtocol modbusProtocol;
+    private ModbusService modbusService;
 
-    public ModbusScheduler(ConfigService configService,ModbusProtocol modbusProtocol) {
-        this.modbusProtocol = modbusProtocol;
+    public ModbusScheduler(ConfigService configService, ModbusService modbusService) {
+        this.modbusService = modbusService;
         this.configService = configService;
     }
 
     @Scheduled(fixedDelay = 5000)
     public void collectModbusData() {
-        modbusProtocol.readSensor();
+        modbusService.readSensor();
 }
 }
