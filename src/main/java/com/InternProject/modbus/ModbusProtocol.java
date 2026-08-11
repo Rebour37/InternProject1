@@ -33,9 +33,6 @@ private float value;
         registers = configService.getSensors();
     }
 
-
-
-
     public void readSensor() {
         modbusDataList.clear();
         modbusClient.connect();
