@@ -55,7 +55,7 @@ public class DataProcessingService {
 
             processedData.add(modbusData);
         }
-        modbusDataRepository.saveAll(processedData
+        modbusDataRepository.saveAll(processedData);
         return processedData;
 
     }

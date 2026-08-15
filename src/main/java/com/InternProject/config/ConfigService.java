@@ -22,14 +22,13 @@ public class ConfigService {
         ObjectMapper objectMapper = new ObjectMapper();
         try {
             ModbusConfigDto data = objectMapper.readValue(file, ModbusConfigDto.class);
-            sensors = data.getRegisters();
+            sensors = data.getSensors();
             connection = data.getConnection();
         }catch (Exception e){
             System.out.println("JSON DOSYASI OKUNAMADI");
+            e.printStackTrace();
         }
     }
-
-
 
     public ConnectionDto getConnection() {
         return connection;

@@ -3,15 +3,16 @@ package com.InternProject.dto;
 import java.util.List;
 
 public class ModbusConfigDto {
-    private List<SensorDto> registers;
+
+    private List<SensorDto> sensors;
     private ConnectionDto connection;
 
-    public List<SensorDto> getRegisters() {
-        return registers;
+    public List<SensorDto> getSensors() {
+        return sensors;
     }
 
-    public void setRegisters(List<SensorDto> registers) {
-        this.registers = registers;
+    public void setSensors(List<SensorDto> sensors) {
+        this.sensors = sensors;
     }
 
     public ConnectionDto getConnection() {
