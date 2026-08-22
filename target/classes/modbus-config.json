@@ -1,363 +1,508 @@
 {
   "connection": {
-    "ip": "192.168.1.41",
+    "ip": "192.168.4.1",
     "port": 1502,
     "unitId": 1
   },
   "sensors": [
     {
-      "name": "TEMP",
+      "name": "SENSOR 1",
       "address": 0,
-      "type": "FLOAT32"
+      "type": "INT16"
     },
     {
-      "name": "RPM",
-      "address": 2,
-      "type": "FLOAT32"
+      "name": "SENSOR 2",
+      "address": 1,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 3",
-      "address": 4,
-      "type": "FLOAT32"
+      "address": 2,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 4",
-      "address": 6,
-      "type": "FLOAT32"
+      "address": 3,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 5",
-      "address": 8,
-      "type": "FLOAT32"
+      "address": 4,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 6",
-      "address": 10,
-      "type": "FLOAT32"
+      "address": 5,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 7",
-      "address": 12,
-      "type": "FLOAT32"
+      "address": 6,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 8",
-      "address": 14,
-      "type": "FLOAT32"
+      "address": 7,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 9",
-      "address": 16,
-      "type": "FLOAT32"
+      "address": 8,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 10",
-      "address": 18,
-      "type": "FLOAT32"
+      "address": 9,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 11",
-      "address": 20,
-      "type": "FLOAT32"
+      "address": 10,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 12",
-      "address": 22,
-      "type": "FLOAT32"
+      "address": 11,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 13",
-      "address": 24,
-      "type": "FLOAT32"
+      "address": 12,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 14",
-      "address": 26,
-      "type": "FLOAT32"
+      "address": 13,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 15",
-      "address": 28,
-      "type": "FLOAT32"
+      "address": 14,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 16",
-      "address": 30,
-      "type": "FLOAT32"
+      "address": 15,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 17",
-      "address": 32,
-      "type": "FLOAT32"
+      "address": 16,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 18",
-      "address": 34,
-      "type": "FLOAT32"
+      "address": 17,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 19",
-      "address": 36,
-      "type": "FLOAT32"
+      "address": 18,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 20",
-      "address": 38,
-      "type": "FLOAT32"
+      "address": 19,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 21",
-      "address": 40,
-      "type": "FLOAT32"
+      "address": 20,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 22",
-      "address": 42,
-      "type": "FLOAT32"
+      "address": 21,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 23",
-      "address": 44,
-      "type": "FLOAT32"
+      "address": 22,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 24",
-      "address": 46,
-      "type": "FLOAT32"
+      "address": 23,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 25",
-      "address": 48,
-      "type": "FLOAT32"
+      "address": 24,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 26",
-      "address": 50,
-      "type": "FLOAT32"
+      "address": 25,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 27",
-      "address": 52,
-      "type": "FLOAT32"
+      "address": 26,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 28",
-      "address": 54,
-      "type": "FLOAT32"
+      "address": 27,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 29",
-      "address": 56,
-      "type": "FLOAT32"
+      "address": 28,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 30",
-      "address": 58,
-      "type": "FLOAT32"
+      "address": 29,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 31",
-      "address": 60,
-      "type": "FLOAT32"
+      "address": 30,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 32",
-      "address": 62,
-      "type": "FLOAT32"
+      "address": 31,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 33",
-      "address": 64,
-      "type": "FLOAT32"
+      "address": 32,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 34",
-      "address": 66,
-      "type": "FLOAT32"
+      "address": 33,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 35",
-      "address": 68,
-      "type": "FLOAT32"
+      "address": 34,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 36",
-      "address": 70,
-      "type": "FLOAT32"
+      "address": 35,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 37",
-      "address": 72,
-      "type": "FLOAT32"
+      "address": 36,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 38",
-      "address": 74,
-      "type": "FLOAT32"
+      "address": 37,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 39",
-      "address": 76,
-      "type": "FLOAT32"
+      "address": 38,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 40",
-      "address": 78,
-      "type": "FLOAT32"
+      "address": 39,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 41",
-      "address": 80,
-      "type": "FLOAT32"
+      "address": 40,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 42",
-      "address": 82,
-      "type": "FLOAT32"
+      "address": 41,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 43",
-      "address": 84,
-      "type": "FLOAT32"
+      "address": 42,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 44",
-      "address": 86,
-      "type": "FLOAT32"
+      "address": 43,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 45",
-      "address": 88,
-      "type": "FLOAT32"
+      "address": 44,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 46",
-      "address": 90,
-      "type": "FLOAT32"
+      "address": 45,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 47",
-      "address": 92,
-      "type": "FLOAT32"
+      "address": 46,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 48",
-      "address": 94,
-      "type": "FLOAT32"
+      "address": 47,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 49",
-      "address": 96,
-      "type": "FLOAT32"
+      "address": 48,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 50",
-      "address": 98,
-      "type": "FLOAT32"
+      "address": 49,
+      "type": "INT16"
     },
     {
       "name": "SENSOR 51",
-      "address": 600,
+      "address": 50,
       "type": "INT16"
     },
     {
       "name": "SENSOR 52",
-      "address": 601,
+      "address": 51,
       "type": "INT16"
     },
     {
       "name": "SENSOR 53",
-      "address": 602,
+      "address": 52,
       "type": "INT16"
     },
     {
       "name": "SENSOR 54",
-      "address": 603,
+      "address": 53,
       "type": "INT16"
     },
     {
       "name": "SENSOR 55",
-      "address": 604,
+      "address": 54,
       "type": "INT16"
     },
     {
       "name": "SENSOR 56",
-      "address": 605,
+      "address": 55,
       "type": "INT16"
     },
     {
       "name": "SENSOR 57",
-      "address": 606,
+      "address": 56,
       "type": "INT16"
     },
     {
       "name": "SENSOR 58",
-      "address": 607,
+      "address": 57,
       "type": "INT16"
     },
     {
       "name": "SENSOR 59",
-      "address": 608,
+      "address": 58,
       "type": "INT16"
     },
     {
       "name": "SENSOR 60",
-      "address": 609,
+      "address": 59,
       "type": "INT16"
     },
     {
       "name": "SENSOR 61",
-      "address": 610,
+      "address": 60,
       "type": "INT16"
     },
     {
       "name": "SENSOR 62",
-      "address": 611,
+      "address": 61,
       "type": "INT16"
     },
     {
       "name": "SENSOR 63",
-      "address": 612,
+      "address": 62,
       "type": "INT16"
     },
     {
       "name": "SENSOR 64",
-      "address": 613,
+      "address": 63,
       "type": "INT16"
     },
     {
       "name": "SENSOR 65",
-      "address": 614,
+      "address": 64,
       "type": "INT16"
     },
     {
       "name": "SENSOR 66",
-      "address": 615,
+      "address": 65,
       "type": "INT16"
     },
     {
       "name": "SENSOR 67",
-      "address": 616,
+      "address": 66,
       "type": "INT16"
     },
     {
       "name": "SENSOR 68",
-      "address": 617,
+      "address": 67,
       "type": "INT16"
     },
     {
       "name": "SENSOR 69",
-      "address": 618,
+      "address": 68,
       "type": "INT16"
     },
     {
       "name": "SENSOR 70",
-      "address": 619,
+      "address": 69,
       "type": "INT16"
     },
     {
       "name": "SENSOR 71",
-      "address": 620,
+      "address": 70,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 72",
+      "address": 71,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 73",
+      "address": 72,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 74",
+      "address": 73,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 75",
+      "address": 74,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 76",
+      "address": 75,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 77",
+      "address": 76,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 78",
+      "address": 77,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 79",
+      "address": 78,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 80",
+      "address": 79,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 81",
+      "address": 80,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 82",
+      "address": 81,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 83",
+      "address": 82,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 84",
+      "address": 83,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 85",
+      "address": 84,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 86",
+      "address": 85,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 87",
+      "address": 86,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 88",
+      "address": 87,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 89",
+      "address": 88,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 90",
+      "address": 89,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 91",
+      "address": 90,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 92",
+      "address": 91,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 93",
+      "address": 92,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 94",
+      "address": 93,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 95",
+      "address": 94,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 96",
+      "address": 95,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 97",
+      "address": 96,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 98",
+      "address": 97,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 99",
+      "address": 98,
+      "type": "INT16"
+    },
+    {
+      "name": "SENSOR 100",
+      "address": 99,
       "type": "INT16"
     }
   ]

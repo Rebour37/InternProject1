@@ -9,17 +9,15 @@ import java.net.Socket;
 @Service
 public class ModbusClient {
     private ConfigService configService;
-private String ip;
-private int port;
 private Socket socket;
 
 public ModbusClient(ConfigService configService){
     this.configService = configService;
-
-    ip = configService.getConnection().getIp();
-    port = configService.getConnection().getPort();
 }
     public void connect() {
+    String ip = configService.getConnection().getIp();
+    int port = configService.getConnection().getPort();
+
         while (true) {
             try {
                 if (socket == null || socket.isClosed() || !socket.isConnected()) {

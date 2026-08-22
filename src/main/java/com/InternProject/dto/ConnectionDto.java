@@ -4,6 +4,13 @@ public class ConnectionDto {
     private String ip;
     private int port;
     private int unitId;
+    private String Endian;
+
+
+    public String getEndian() {return Endian;}
+
+    public void setEndian(String endian) {Endian = endian;}
+
     public int getUnitId() {
         return unitId;
     }

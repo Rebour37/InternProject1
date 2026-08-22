@@ -3,10 +3,7 @@ package com.InternProject.service;
 import com.InternProject.config.ConfigService;
 import com.InternProject.dto.ModbusDataDto;
 import com.InternProject.dto.SensorDto;
-import com.InternProject.modbus.ModbusClient;
-import com.InternProject.modbus.ModbusCreateRequest;
-import com.InternProject.modbus.ModbusGetType;
-import com.InternProject.modbus.ModbusReadRegister;
+import com.InternProject.modbus.*;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
@@ -19,43 +16,43 @@ public class ModbusService {
     private ModbusReadRegister modbusReadRegister;
     private ModbusClient modbusClient;
     private ModbusGetType modbusGetType;
+private ModbusSendRequest modbusSendRequest;
 
-    private int unitId;
-    private int quantity;
-    private float value;
-
-    private List<SensorDto> registers;
-
-
-    public ModbusService(ConfigService configService, ModbusCreateRequest modbusCreateRequest, ModbusReadRegister modbusReadRegister, ModbusClient modbusClient,ModbusGetType modbusGetType) {
+    public ModbusService(ConfigService configService,ModbusSendRequest modbusSendRequest, ModbusCreateRequest modbusCreateRequest, ModbusReadRegister modbusReadRegister, ModbusClient modbusClient, ModbusGetType modbusGetType) {
         this.modbusGetType = modbusGetType;
+        this.configService = configService;
         this.modbusClient = modbusClient;
         this.modbusReadRegister = modbusReadRegister;
         this.modbusCreateRequest = modbusCreateRequest;
-        this.configService = configService;
-
-        unitId = configService.getConnection().getUnitId();
-        registers = configService.getSensors();
+       this.modbusSendRequest = modbusSendRequest;
     }
 
     public List<ModbusDataDto> readSensor() {
+        int unitId = configService.getConnection().getUnitId();
+      float value;
+        List<SensorDto> registers = configService.getSensors();;
         List<ModbusDataDto> modbusDataList = new ArrayList<>();
         modbusClient.connect();
         for (SensorDto sensor : registers) {
-           quantity = modbusGetType.getQuanity(sensor.getType());
+           int quantity = modbusGetType.getQuanity(sensor.getType());
            if(quantity == 0)
            {
                System.out.println("HATALI TYPE GİRİŞİ");
                continue;
            }
             byte[] request = modbusCreateRequest.createRequest(sensor.getAddress(), quantity, unitId);
-            byte[] response = modbusCreateRequest.sendRequest(request, quantity);
+            byte[] response = modbusSendRequest.sendRequest(request, quantity);
             if(response == null)
             {
                 System.out.println(sensor+":Response Alınamadı...");
                    continue;
             }
             value = modbusReadRegister.readResponse(response, quantity);
+            if(value == -1)
+            {
+                System.out.println(sensor+":Deger Alınamadı...");
+continue;
+            }
 
             ModbusDataDto data = new ModbusDataDto();
             data.setName(sensor.getName());
