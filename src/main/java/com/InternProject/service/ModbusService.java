@@ -1,6 +1,7 @@
 package com.InternProject.service;
 
 import com.InternProject.config.ConfigService;
+import com.InternProject.config.ThresholdControl;
 import com.InternProject.dto.ModbusDataDto;
 import com.InternProject.dto.SensorDto;
 import com.InternProject.modbus.*;
@@ -16,10 +17,12 @@ public class ModbusService {
     private ModbusReadRegister modbusReadRegister;
     private ModbusClient modbusClient;
     private ModbusGetType modbusGetType;
+    private ThresholdControl thresholdControl;
 private ModbusSendRequest modbusSendRequest;
 
-    public ModbusService(ConfigService configService,ModbusSendRequest modbusSendRequest, ModbusCreateRequest modbusCreateRequest, ModbusReadRegister modbusReadRegister, ModbusClient modbusClient, ModbusGetType modbusGetType) {
+    public ModbusService(ThresholdControl thresholdControl,ConfigService configService,ModbusSendRequest modbusSendRequest, ModbusCreateRequest modbusCreateRequest, ModbusReadRegister modbusReadRegister, ModbusClient modbusClient, ModbusGetType modbusGetType) {
         this.modbusGetType = modbusGetType;
+        this.thresholdControl = thresholdControl;
         this.configService = configService;
         this.modbusClient = modbusClient;
         this.modbusReadRegister = modbusReadRegister;
@@ -59,8 +62,13 @@ continue;
             data.setAddress(sensor.getAddress());
             data.setType(sensor.getType());
             data.setValue(value);
+            data.setWarning(sensor.getWarning());
             modbusDataList.add(data);
+            thresholdControl.controlThreshold(data);
+
+
         }
+
    return modbusDataList; }
 
 }

@@ -7,6 +7,11 @@ public class ConnectionDto {
     private String Endian;
 
 
+
+
+
+
+
     public String getEndian() {return Endian;}
 
     public void setEndian(String endian) {Endian = endian;}

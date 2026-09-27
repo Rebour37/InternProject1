@@ -20,7 +20,6 @@ public class DataController {
     @GetMapping
     public List<ModbusData> getData() {
         return dataService.getAllData();
-
     }
 
 

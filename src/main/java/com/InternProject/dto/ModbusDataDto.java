@@ -4,9 +4,16 @@ public class ModbusDataDto {
     private String name;
     private int address;
     private String type;
+    private int Warning;
     private float value;
 
 
+
+
+
+    public int getWarning() {return Warning;}
+
+    public void setWarning(int warning) {Warning = warning;}
 
     public float getValue() {return value;}
 
